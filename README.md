@@ -84,7 +84,7 @@ Want to make this even better? Try:
 ```
 mnist-classifier/
 │
-├── mnist_classifier.py    # Main training script
+├── mnist_train.py    # Main training script
 ├── data/                  # MNIST dataset (auto-downloaded)
 └── README.md             # You are here!
 ```
